@@ -4,7 +4,7 @@
 
 ## Campaign(object)
 
-The campaign object is a holder for everything that goes into a DMS campaign.
+The campaign object is a holder for everything that goes into a DMS campaign.  
 Starts game, restarts, and has overall party management (not individual members, but for overall stats and things)
 
 ```python
