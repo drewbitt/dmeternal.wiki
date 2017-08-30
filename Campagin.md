@@ -1,17 +1,17 @@
-# Documentation for campagin
+# Documentation for campaign
 
 **Contains much of the methods for starting the game, party management, etc.**
 
-
-## Campaign(object):
+## Campaign(object)
 
 The campaign object is a holder for everything that goes into a DMS campaign.
+Starts game, restarts, and has overall party management (not individual members, but for overall stats and things)
 
 ```python
 
 class Campaign(object):
     def __init__(self, name, scene, entrance, xp_scale):
-        # initializes name, party, graveyard, scene, enterance,
+        # initializes name, party, graveyard, scene, entrance,
         # destination, contents, scripts, known spells, fight, gold, day, and xp_scale
     def add_party(self, party):
         # Add the party, give them random spells, fill the known spell list
