@@ -16,12 +16,14 @@ class Campaign(object):
     def add_party(self, party):
         # Add the party, give them random spells, fill the known spell list
         for pc in self.party:
-            # loops through all spells, checks if player has them, if so, sets has_color[index] = True
+            # loops through all spells, checks if player has them, if so,
+            # sets has_color[index] = True
         for spell in spells.SPELL_LIST:
-            # if character has color of random spell gem, say they know spell - spell is from spell list.
-            # give spell if spell rank is 1.
+            # if character has color of random spell gem, say they know spell.
+            # spell is from spell list. gives spell to list if spell rank is 1.
         for t in range(3):
-            # if spell rank is 2, only give them 1 rank 2 spell at random - does this 3 times, no repeats.
+            # if spell rank is 2, only give them 1 rank 2 spell at random -
+            # does this 3 times, no repeats.
         self.update(library)
     def first_living_pc(self)
         # returns first living PC in party
@@ -38,16 +40,17 @@ class Campaign(object):
     def activate_monster(self, mon):
         # prepares monster for combat - either fighting or not
     def place_party(self):
-        # Stick the party close to the waypoint. Random entry point from options of certain distance
+        # Stick the party close to the waypoint. Random entry point from options of certain
+        # distance
     def remove_party_from_scene(self):
     def rest(self, max_restore=1.0):
         # Increment the day counter, restore hp and mp.
     def check_adventurers_guild(self, screen):
-        # game restarts. if party is all dead & you have attr, move to adventurers guild (game restarts). 
-        # places party if you choose them after restart
+        # game restarts. if party is all dead & you have attr, move to adventurers guild
+        # (game restarts). places party if you choose them after restart
     def play(self, screen):
-        # plays the game. basically the method that __init__ calls to start the campaign / game!
-        # If the campaign is loaded without a valid party, and there's an adventurer's guild around, 
+        # plays the game. the method that __init__ calls to start the campaign/game!
+        # If the campaign is loaded without a party,& there's an adventurer's guild around,
         # try to load a party.
     def active_plots(self):
         # returns active scripts/ active plot elements
