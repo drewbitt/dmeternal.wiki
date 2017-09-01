@@ -79,7 +79,8 @@ def browse_pcs(screen):
 ```
 
 Another class, `class random_party(list):` exists as well, used to generate random party members
-```class random_party(list):
+```pytho
+class random_party(list):
         # Create a random party of adventurers
         # Has list of all classes, chooses a random fighter, thief, priest, mage in a class variable (not list var)
         # uses init to append these characters to the random_party object
@@ -92,4 +93,3 @@ Another class, `class random_party(list):` exists as well, used to generate rand
     def rate_stats(self, canpc):
         # Return a score rating the statistics of this candidate PC
 ```
-End
