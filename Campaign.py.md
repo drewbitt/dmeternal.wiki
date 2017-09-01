@@ -82,7 +82,7 @@ Another class, `class Random_party(list):` exists as well, used to generate rand
 ```python
 class Random_party(list):
         # Create a random party of adventurers
-        # Has list of all classes, chooses a random fighter, thief, priest, mage in a class variable (not list var)
+        # Has list of all classes, chooses a random fighter, thief, priest, mage in a class variable
         # uses init to append these characters to the random_party object
     def create_pc(self, job):
         # Create a PC with the given job. Gives them random species, gender.
