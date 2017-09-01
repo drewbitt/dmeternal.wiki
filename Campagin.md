@@ -36,13 +36,14 @@ class Campaign(object):
     def party_stat(self, ps_skill, ps_bonus=None):
         # Returns best stat of all party members for a certain skill
     def save(self, screen=None)
-        # saves campaign, uses pickle
+        # saves campaign to file, uses cpickle
     def activate_monster(self, mon):
         # prepares monster for combat - either fighting or not
     def place_party(self):
         # Stick the party close to the waypoint. Random entry point from options of certain
         # distance
     def remove_party_from_scene(self):
+        # If any of your pcs are in the scene, remove them
     def rest(self, max_restore=1.0):
         # Increment the day counter, restore hp and mp.
     def check_adventurers_guild(self, screen):
@@ -53,7 +54,7 @@ class Campaign(object):
         # If the campaign is loaded without a party,& there's an adventurer's guild around,
         # try to load a party.
     def active_plots(self):
-        # returns active scripts/ active plot elements
+        # yields active plots either in scene scripts or campagin.scripts
     def current_root_scene(self):
         # Return the city where the action's currently taking place.
     def current_world(self):
@@ -61,10 +62,34 @@ class Campaign(object):
     def dump_info(self):
         # Print info on all scenes in this world.
     def add_story(self):
-        # adds story to plot
+       # adds story to current plot state, builds the narrative
     def library_has_spell(self, nuspell):
         # Return True if the library already has this spell.
     def update_library(self):
         # for each player in party, for each technique of player, if spell not in library
         # then add spell to known spells
 ```
+
+There is also a browse_pcs method not in a Campagin() object
+
+```python
+def browse_pcs(screen):
+        # Look at the previously created characters.
+        # Start by loading all characters from disk.
+```
+
+Another class, `class random_party(list):` exists as well, used to generate random party members
+```class random_party(list):
+        # Create a random party of adventurers
+        # Has list of all classes, chooses a random fighter, thief, priest, mage in a class variable (not list var)
+        # uses init to append these characters to the random_party object
+    def create_pc(self, job):
+        # Create a PC with the given job. Gives them random species, gender.
+        # What init runs to create a char
+        # checks to see if char is better than any other generated character and returns best - 5 random iterations
+    def newpc_is_better(self,newpc,oldpc):
+        # eturns True if stats of newpc is better than oldpc stats, using rate_stats to determine
+    def rate_stats(self, canpc):
+        # Return a score rating the statistics of this candidate PC
+```
+End
