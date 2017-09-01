@@ -78,9 +78,9 @@ def browse_pcs(screen):
         # Start by loading all characters from disk.
 ```
 
-Another class, `class random_party(list):` exists as well, used to generate random party members
-```pytho
-class random_party(list):
+Another class, `class Random_party(list):` exists as well, used to generate random party members
+```python
+class Random_party(list):
         # Create a random party of adventurers
         # Has list of all classes, chooses a random fighter, thief, priest, mage in a class variable (not list var)
         # uses init to append these characters to the random_party object
