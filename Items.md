@@ -1,8 +1,10 @@
 # Items
 Contains Documentation for the items that are in the game.
 
-## Item (class)
-Each item is its own class. Each class contains information variables about the item. Each class item has a "true name variable." This name can vary from the actual class name. 
+## Items(class)
+Each item is its own class. Each class contains information variables about the item. Each class item has a "true name variable." This name can vary from the actual class name.
+
+# Weapons 
 
 ```python
 class Shortsword( Item ):
@@ -26,17 +28,7 @@ class Shortbow( MissileWeapon ):
     attackdata = Attack( (1,6,0), skill_mod=stats.REFLEXES, damage_mod=None, \
         element=stats.RESIST_PIERCING, shot_anim = animobs.Arrow, reach=8 )
 ```
-```python
-class PotionOfHealing( Consumable ):
-    true_name = "Potion of Healing"
-    true_desc = "This potion restores 3d8 damage instantly."
-    itemtype = POTION
-    mass_per_q = 4
-    cost_per_q = 50
-    tech = invocations.Invocation( "Healing",
-        effects.HealthRestore( dice=(3,8,0) ),
-        com_tar=targetarea.SelfOnly(), exp_tar=targetarea.SelfOnly() )
-```
+
 ## Class Elements
 * **true_name:** This is the name that the appears for the item in game
 * **true_desc:** This is the description of the item that appears in game
@@ -48,6 +40,7 @@ class PotionOfHealing( Consumable ):
 ## Missile Weapons
 Bows and Slings are classified as missile weapons and have an additional element called **AMMOTYPE** this tells the game what type of ammo the weapon uses.
 ### Ammo
+Ammo is used for missile weapons. Once a character is out of ammo for a particular weapon that weapon can't be used until the character has more ammo in their inventory.
 ```python
 class Arrows( Ammo ):
     true_name = "Arrows"
