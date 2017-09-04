@@ -54,7 +54,7 @@ class Bullets( Ammo ):
     true_desc = "The ammunition for slings."
     itemtype = BULLET
 ```
-## Armor
+# Armor
 ```python
 class BandedMail( Clothing ):
     true_name = "Banded Mail"
