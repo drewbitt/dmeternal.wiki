@@ -37,3 +37,11 @@ class PotionOfHealing( Consumable ):
         effects.HealthRestore( dice=(3,8,0) ),
         com_tar=targetarea.SelfOnly(), exp_tar=targetarea.SelfOnly() )
 ```
+## Class Elements
+**true_name:** This is the name that the appears for the item in game
+**true_desc:** This is the description of the item that appears in game
+**itemtype:** The broad category for the item
+**avatar_image:** This tells the game what sprite to use in order to show the character holding the item
+**avatar_frame:** Have not figured this one out yet
+**mass:** Tells the game how much inventory space an item takes up
+**attackdata:** contains information about the stats for making an attack
