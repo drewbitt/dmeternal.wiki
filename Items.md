@@ -54,4 +54,18 @@ class Bullets( Ammo ):
     true_desc = "The ammunition for slings."
     itemtype = BULLET
 ```
+## Armor
+```python
+class BandedMail( Clothing ):
+    true_name = "Banded Mail"
+    true_desc = ""
+    itemtype = HEAVY_ARMOR
+    avatar_image = "avatar_heavyarmor.png"
+    avatar_frame = 1
+    pants_frame = 10
+    statline = stats.StatMod({ stats.PHYSICAL_DEFENSE: 25, stats.MAGIC_ATTACK: -20, stats.STEALTH: -10 })
+    mass = 345
+```
+The armor classes have the same elements as other items but they add on the **statline** element. This line tells the game what stats the item affects.  
+In the above code snippet the Banded Mail adds 25 to PHYSICAL_DEFENSE but subtracts MAGIC_ATTACK and STEALTH by 20 and 10 respectively.
 
