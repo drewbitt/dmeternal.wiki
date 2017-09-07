@@ -58,7 +58,7 @@ As an example, the "SHORTBOW" ability shown below has defined effects for on_suc
 
 Listed below are all of the "common abilities" outlined in this file.
 
-    # Techniques
+//Techniques
 
 SHORTBOW = invocations.Invocation( "Arrow",
       effects.PhysicalAttackRoll( att_stat=stats.REFLEXES, att_modifier=5, on_success = (
@@ -84,7 +84,7 @@ COMPOSITEBOW = invocations.Invocation( "Arrow",
       ,) ), com_tar=targetarea.SingleTarget(reach=9), shot_anim=animobs.Arrow, ai_tar=invocations.TargetEnemy()
     )
 
-# Extra Effects for attaching to attacks.
+//Extra Effects for attaching to attacks.
 
 BURN_ATTACK = effects.OpposedRoll( att_stat=None, def_stat=stats.REFLEXES, on_success = (
             effects.HealthDamage( (1,6,0), stat_bonus=None, element=stats.RESIST_FIRE, anim=animobs.RedCloud ),
