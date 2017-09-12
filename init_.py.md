@@ -17,7 +17,7 @@ Init is the first file called upon starting the game and is thus mostly responsi
         screen = pygame.display.set_mode( (800,600) )
 ```
 
-to set fullscreen on or off one must change the fullscreen variable in "config_defaults.cfg" found in /game/data
+to set fullscreen on or off one must change the fullscreen variable in "config.cfg" found in Users/"yourUser"/dmeternal in windows
 
 ### the menu
 The main function then creates a menu by calling the rpgmenu module and then places at the center of the screen.
