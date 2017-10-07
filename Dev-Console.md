@@ -16,8 +16,9 @@ Using the console:
 Programming the console:
 You can edit the pyconsole.cfg file for some things. You will also need to edit the pyconsole.Console command (in exploration) to add functions / key calls if you'd like. Definining functions goes something like this:
 
-```python def polygon(pointlist, color=[0,0,0], width=0):
-	'''\
+```python
+ def polygon(pointlist, color=[0,0,0], width=0):
+        '''\
 	Call pygame.draw.polygon
 	Parameters:
 		pointlist - list of vertices
